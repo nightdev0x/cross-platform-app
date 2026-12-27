@@ -1,0 +1,32 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Wasl",
+        "subtitle": "A new app is taking shape",
+        "description": "Wasl is a mobile app built for iPhone with a clean, modern interface.\n\nThe design uses soft gradients, blurred glass effects, and smooth animations, with tactile haptic feedback as you move around.\n\nThe app supports notifications and home screen quick actions, so getting back in takes a single press.\n\nThis first version is a starting point. The core experience has not been described in detail yet, so this listing covers only what is in place today: the look, the feel, and the foundation for what follows.",
+        "keywords": [
+          "mobile",
+          "gradient",
+          "haptic",
+          "glass",
+          "notifications",
+          "shortcuts",
+          "design",
+          "minimal"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Wasl",
+        "shortDescription": "A clean mobile app with smooth motion, glass effects, and haptic feedback.",
+        "fullDescription": "Wasl is a mobile app built around a clean, modern interface. It uses soft gradients, blurred glass effects, and fluid animations to make every screen feel polished.\n\nTouch feedback is part of the design. Gentle haptics respond as you tap and move through the screens, so the experience feels tactile and responsive.\n\nThe app supports notifications and quick actions from the home screen. Getting back to what you need takes only a press, and alerts can keep you informed.\n\nText is set in readable, carefully chosen fonts, and icons stay crisp at any screen size. Layouts adapt to different devices and respect safe areas, so content is never hidden behind a notch or system bar.\n\nThis is an early version, and the listing covers only the features that are in place today: the interface, the animation, the haptics, notifications, and quick actions."
+      }
+    }
+  }
+}
