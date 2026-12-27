@@ -1,0 +1,17 @@
+export const en = {
+  "common.today": "Today",
+  "common.yesterday": "Yesterday",
+  "common.search": "Search",
+  "common.clear": "Clear",
+  "common.loading": "Loading",
+  "common.retry": "Try again",
+  "common.showPassword": "Show password",
+  "common.hidePassword": "Hide password",
+  "common.offlineTitle": "You're offline",
+  "common.offlineBody": "Messages will send when you're back online.",
+  "presence.online": "online",
+  "presence.minutesAgo": "last active {n} min ago",
+  "presence.hoursAgo": "last active {n} h ago",
+  "presence.onDay": "last active {day}",
+  "chats.unreadCount": "{n} unread",
+} as const;
