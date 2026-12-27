@@ -2,41 +2,54 @@
 @tailwind components;
 @tailwind utilities;
 
-/* RGB channels so tailwind.config.ts can add alpha; lib/theme.ts mirrors them as hex. iOS system colors, with the
-   accents from Apple's increased-contrast set and a darker light muted text so every pairing clears 4.5:1. */
+/* Wasl color tokens as RGB channels so tailwind.config.ts can add alpha; lib/theme.ts mirrors them as hex. */
 @layer base {
   :root {
-    --background: 242 242 247;
-    --foreground: 0 0 0;
+    --background: 246 247 251;
+    --foreground: 21 25 56;
     --card: 255 255 255;
-    --card-foreground: 0 0 0;
-    --primary: 0 64 221;
+    --card-foreground: 21 25 56;
+    --primary: 46 58 159;
+    --primary-pressed: 37 48 127;
     --primary-foreground: 255 255 255;
-    --secondary: 229 229 234;
-    --secondary-foreground: 0 0 0;
-    --muted: 229 229 234;
-    --muted-foreground: 92 92 97;
-    --destructive: 215 0 21;
+    --secondary: 233 235 245;
+    --secondary-foreground: 21 25 56;
+    --muted: 233 235 245;
+    --muted-foreground: 89 95 125;
+    --bubble-out: 46 58 159;
+    --bubble-in: 233 235 245;
+    --attention: 242 178 62;
+    --attention-foreground: 21 25 56;
+    --success: 22 114 79;
+    --success-foreground: 255 255 255;
+    --destructive: 184 50 63;
     --destructive-foreground: 255 255 255;
-    --border: 231 231 232;
-    --input: 229 229 234;
+    --border: 221 224 236;
+    --input: 255 255 255;
   }
 
   .dark:root {
-    --background: 0 0 0;
-    --foreground: 255 255 255;
-    --card: 28 28 30;
-    --card-foreground: 255 255 255;
-    --primary: 64 156 255;
-    --primary-foreground: 0 0 0;
-    --secondary: 44 44 46;
-    --secondary-foreground: 255 255 255;
-    --muted: 44 44 46;
-    --muted-foreground: 152 152 157;
-    --destructive: 255 69 58;
-    --destructive-foreground: 0 0 0;
-    --border: 56 56 58;
-    --input: 44 44 46;
+    --background: 14 16 39;
+    --foreground: 238 240 255;
+    --card: 24 27 56;
+    --card-foreground: 238 240 255;
+    --primary: 152 163 255;
+    --primary-pressed: 128 140 240;
+    --primary-foreground: 14 16 39;
+    --secondary: 35 38 74;
+    --secondary-foreground: 238 240 255;
+    --muted: 35 38 74;
+    --muted-foreground: 166 171 203;
+    --bubble-out: 61 73 184;
+    --bubble-in: 35 38 74;
+    --attention: 242 178 62;
+    --attention-foreground: 21 25 56;
+    --success: 95 208 162;
+    --success-foreground: 14 16 39;
+    --destructive: 255 128 136;
+    --destructive-foreground: 14 16 39;
+    --border: 46 50 89;
+    --input: 24 27 56;
   }
 }
 
@@ -44,4 +57,9 @@
    tab label in the fixed-height tab item gets squeezed and clips its glyphs. */
 [role="tablist"] [role="tab"] > div[dir] {
   flex-shrink: 0;
+}
+
+/* Quick view only: in Arabic every line starts from the right, whatever script it is written in. */
+html[dir="rtl"] body {
+  text-align: right;
 }

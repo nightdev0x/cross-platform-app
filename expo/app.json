@@ -1,13 +1,17 @@
 {
   "expo": {
-    "name": "Untitled",
+    "name": "Wasl",
     "slug": "p9be263f5ab2f409aa3fdb8145d6e0c07",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "scheme": "p9be263f5ab2f409aa3fdb8145d6e0c07",
-    "platforms": ["ios", "android", "web"],
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
     "ios": {
       "supportsTablet": false,
       "requireFullScreen": true,
@@ -28,6 +32,9 @@
     ],
     "android": {
       "package": "app.p9be263f5ab2f409aa3fdb8145d6e0c07"
+    },
+    "extra": {
+      "supportsRTL": true
     }
   }
 }
